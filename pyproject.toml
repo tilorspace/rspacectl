@@ -37,7 +37,7 @@ keychain = ["keyring"]
 [tool.poetry.group.dev.dependencies]
 pytest = ">=7.0"
 pytest-mock = ">=3.10"
-ruff = "0.17.3"
+ruff = "0.17.6"
 
 [tool.poetry.scripts]
 rspace = "rspacectl.app:main"
